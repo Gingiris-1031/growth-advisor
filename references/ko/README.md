@@ -53,6 +53,6 @@
 - **커뮤니티를 방어로**: 경쟁사가 하루아침에 복제할 수 없는 커뮤니티 구축
 
 ## 관련 Gingiris Skills
-- 전체 버전: https://clawhub.ai/skill/gingiris-growth-finder
-- 모든 스킬: https://clawhub.ai/user/gingiris
+- 전체 버전: https://clawhub.ai/gingiris-1031/skills/gingiris-growth-finder
+- 모든 스킬: https://clawhub.ai/gingiris-1031
 - 팔로우: [@WeiYipei on X](https://x.com/WeiYipei)

@@ -53,6 +53,6 @@
 - **コミュニティを防御に**: 競合が一夜にして複製できないコミュニティを構築
 
 ## 関連Gingiris Skills
-- フルバージョン: https://clawhub.ai/skill/gingiris-growth-finder
-- 全スキル一覧: https://clawhub.ai/user/gingiris
+- フルバージョン: https://clawhub.ai/gingiris-1031/skills/gingiris-growth-finder
+- 全スキル一覧: https://clawhub.ai/gingiris-1031
 - フォロー: [@WeiYipei on X](https://x.com/WeiYipei)

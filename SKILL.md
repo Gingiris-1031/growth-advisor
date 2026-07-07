@@ -16,6 +16,6 @@ Your personal growth advisor — ask questions, get tailored strategies for your
 - **Competitive positioning**: How to differentiate in a crowded market
 
 ## Related Gingiris Skills
-- Full version: https://clawhub.ai/skill/gingiris-growth-finder
-- All skills: https://clawhub.ai/user/gingiris
+- Full version: https://clawhub.ai/gingiris-1031/skills/gingiris-growth-finder
+- All skills: https://clawhub.ai/gingiris-1031
 - Follow: [@WeiYipei on X](https://x.com/WeiYipei)
