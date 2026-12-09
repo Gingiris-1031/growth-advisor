@@ -1,3 +1,11 @@
+<!-- gingiris-hub:start -->
+<p align="center"><a href="https://tools.gingiris.com/skills/?utm_source=github&utm_medium=readme&utm_campaign=growth-advisor"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-skills-en.png" alt="Gingiris Skills — Make your next move." width="100%"></a></p>
+
+> **Part of [Gingiris Skills](https://github.com/Gingiris-1031/gingiris-skills)** — this repository is an archived mirror; the maintained version lives in the monorepo. 本仓库是归档镜像，最新版在主仓库。
+>
+> Install: `npx -y skills add Gingiris-1031/gingiris-skills -l` · Free tool: [Growth diagnostic](https://tools.gingiris.com/tools/growth-diagnostic/?utm_source=github&utm_medium=readme&utm_campaign=growth-advisor) · [Skill page](https://tools.gingiris.com/skills/?utm_source=github&utm_medium=readme&utm_campaign=growth-advisor) · [Gingiris](https://gingiris.com)
+<!-- gingiris-hub:end -->
+
 # 🧠 Growth Advisor — 1:1 Strategy Sessions in Your Agent
 
 This one isn't a document to read — it's an advisor to talk to. Install it and your AI agent runs personalized growth strategy sessions grounded in your product, stage, and resources.
@@ -32,4 +40,4 @@ MIT-0 — free to use, modify, and redistribute.
 
 ---
 
-*Built by Iris (生姜 Iris), ex-COO @ AFFiNE, from 150+ AI startup consultations · [gingiris.tools](https://gingiris.tools) · [ClawHub](https://clawhub.ai/gingiris-1031)*
+*Built by Iris (生姜 Iris), ex-COO @ AFFiNE, from 150+ AI startup consultations · [tools.gingiris.com](https://tools.gingiris.com) · [ClawHub](https://clawhub.ai/gingiris-1031)*
